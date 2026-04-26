@@ -1,4 +1,4 @@
-#ifndef ISOSCELES_TRIANGLE_H
+﻿#ifndef ISOSCELES_TRIANGLE_H
 #define ISOSCELES_TRIANGLE_H
 
 #include "Triangle.h"

@@ -1,6 +1,6 @@
-#include "EquilateralTriangle.h"
+п»ї#include "EquilateralTriangle.h"
 
 EquilateralTriangle::EquilateralTriangle(int a)
 	: Triangle(a, a, a, 60, 60, 60) {
-	name = "Равносторонний треугольник";
+	name = "Р Р°РІРЅРѕСЃС‚РѕСЂРѕРЅРЅРёР№ С‚СЂРµСѓРіРѕР»СЊРЅРёРє";
 }

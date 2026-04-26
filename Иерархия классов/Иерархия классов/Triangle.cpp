@@ -1,7 +1,7 @@
-#include "Triangle.h"
+п»ї#include "Triangle.h"
 
 Triangle::Triangle(int a, int b, int c, int A, int B, int C)
-	: Figure("Треугольник", 3),
+	: Figure("РўСЂРµСѓРіРѕР»СЊРЅРёРє", 3),
 	a(a), b(b), c(c),
 	A(A), B(B), C(C) {}
 

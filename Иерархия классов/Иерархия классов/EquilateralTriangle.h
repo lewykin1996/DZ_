@@ -1,4 +1,4 @@
-#ifndef EQUILATERAL_TRIANGLE_H
+﻿#ifndef EQUILATERAL_TRIANGLE_H
 #define EQUILATERAL_TRIANGLE_H
 
 #include "Triangle.h"

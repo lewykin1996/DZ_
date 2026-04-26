@@ -1,4 +1,4 @@
-#include "Figure.h"
+﻿#include "Figure.h"
 
 Figure::Figure(std::string n, int sides)
 	: name(n), sides_count(sides) {}

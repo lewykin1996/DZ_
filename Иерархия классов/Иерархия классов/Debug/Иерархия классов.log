@@ -1,10 +1,14 @@
-﻿  EquilateralTriangle.cpp
+﻿D:\visua\Common7\IDE\VC\VCTargets\Microsoft.CppBuild.targets(391,5): warning MSB8028: промежуточный каталог (Debug\) содержит файлы, которые используются совместно с другим проектом (Иерархия классов.vcxproj).  Это может привести к ошибкам очистки и перестроения.
+  EquilateralTriangle.cpp
+  Figure.cpp
   IsoscelesTriangle.cpp
   Parallelogram.cpp
+  Quadrangle.cpp
   Rectangle.cpp
   Rhombus.cpp
   RightTriangle.cpp
   Square.cpp
-  Иерархия классов.cpp
+  Triangle.cpp
+  class hierarchies.cpp
   Создание кода...
-  Иерархия классов.vcxproj -> D:\Курс разработчик С++\Базовое программирование С++\Иерархия классов\Debug\Иерархия классов.exe
+  Иерархия классов.vcxproj -> D:\Курс разработчик С++\Базовое программирование С++\Иерархия классов\Debug\class hierarchies.exe
