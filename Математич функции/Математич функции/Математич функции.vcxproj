@@ -152,7 +152,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="math_functions.cpp" />
-    <ClCompile Include="math_funstions_.cpp" />
+    <ClCompile Include="math_funstions.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="math_functions.h" />

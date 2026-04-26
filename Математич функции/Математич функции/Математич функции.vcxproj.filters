@@ -21,7 +21,7 @@
     <ClCompile Include="math_functions.cpp">
       <Filter>MyMatch</Filter>
     </ClCompile>
-    <ClCompile Include="math_funstions_.cpp">
+    <ClCompile Include="math_funstions.cpp">
       <Filter>Исходные файлы</Filter>
     </ClCompile>
   </ItemGroup>

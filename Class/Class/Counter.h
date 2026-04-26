@@ -13,4 +13,4 @@ class Counter {
 		int get_value() const; // =
 };
 
-#endif // !COUNTER_H
+#endif
